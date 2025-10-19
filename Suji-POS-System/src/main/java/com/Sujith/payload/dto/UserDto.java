@@ -1,0 +1,32 @@
+package com.Sujith.payload.dto;
+
+import com.Sujith.domain.userRole;
+import jakarta.persistence.Column;
+import jakarta.persistence.Id;
+import jakarta.validation.constraints.Email;
+import lombok.Data;
+
+import java.time.LocalDateTime;
+
+@Data
+public class UserDto {
+    private Long id;
+
+    private String fullname;
+
+    private String email;
+
+    private String phone;
+
+    private userRole role;
+
+    private String password;
+
+    private Long branchId;
+
+    private Long storeId;
+
+    private LocalDateTime createdAt;
+    private LocalDateTime updatedAt;
+    private LocalDateTime lastLogin;
+}
